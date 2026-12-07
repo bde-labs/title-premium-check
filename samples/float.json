@@ -1,0 +1,11 @@
+{
+  "effective_date": "2026-04-10",
+  "land": "residential",
+  "owner_policy": {
+    "amount": "400000"
+  },
+  "loan_policies": [],
+  "stated": {
+    "owner_premium": 2262.0
+  }
+}
