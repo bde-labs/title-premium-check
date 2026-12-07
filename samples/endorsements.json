@@ -1,0 +1,35 @@
+{
+  "effective_date": "2026-04-10",
+  "land": "residential",
+  "owner_policy": {
+    "amount": "400000"
+  },
+  "loan_policies": [
+    {
+      "amount": "360000",
+      "simultaneous": true
+    }
+  ],
+  "endorsements": [
+    {
+      "form": "R-16",
+      "policy": "owner"
+    },
+    {
+      "form": "T-19.1",
+      "policy": "owner"
+    },
+    {
+      "form": "T-3-assignment",
+      "policy": "loan",
+      "years_since_policy": "2.5"
+    }
+  ],
+  "stated": {
+    "endorsement_premiums": {
+      "R-16": "113.10",
+      "T-19.1": "113.10",
+      "T-3-assignment": "508.00"
+    }
+  }
+}

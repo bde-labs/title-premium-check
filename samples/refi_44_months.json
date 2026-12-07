@@ -1,0 +1,21 @@
+{
+  "effective_date": "2026-09-15",
+  "land": "residential",
+  "loan_policies": [
+    {
+      "amount": "310000",
+      "simultaneous": false
+    }
+  ],
+  "refinance": {
+    "prior_policy_date": "2023-01-15",
+    "prior_original_amount": "320000",
+    "payoff_balance": "305123"
+  },
+  "stated": {
+    "loan_premiums": [
+      "920.50"
+    ],
+    "total": "920.50"
+  }
+}
